@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "layout-foundry/quantity-planner",
+	"version": "0.1.0",
+	"title": "Quantity planner",
+	"category": "woocommerce",
+	"icon": "calculator",
+	"description": "Shoppers enter room or wall sizes and get whole packs or rolls of this product, then add them to the basket.",
+	"keywords": [ "tiles", "flooring", "wallpaper", "paving", "quantity" ],
+	"textdomain": "layout-foundry-quantities",
+	"usesContext": [ "postId", "postType" ],
+	"supports": {
+		"html": false,
+		"multiple": false
+	},
+	"editorScript": "file:./editor.js",
+	"render": "file:./render.php"
+}
